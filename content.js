@@ -22,6 +22,7 @@ window.addEventListener('message', (event) => {
 
 // Shortcut listeners
 document.addEventListener('keydown', (e) => {
+  if (!e.key) return;
   keysPressed[e.key.toLowerCase()] = true;
 
   // Auto-Nuke: Alt + C + R
@@ -56,6 +57,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 document.addEventListener('keyup', (e) => {
+  if (!e.key) return;
   keysPressed[e.key.toLowerCase()] = false;
 });
 
